@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For Somya 💗</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Raleway:wght@200;300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <!-- Progress indicator -->
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Navigation arrows -->
+    <button class="nav-arrow nav-arrow-up" id="navUp" aria-label="Previous">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M12 19V5M12 5L5 12M12 5L19 12"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+
+    <button class="nav-arrow nav-arrow-down" id="navDown" aria-label="Next">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M12 5V19M12 19L19 12M12 19L5 12"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+
+    <!-- Sound toggle -->
+    <button class="sound-toggle" id="soundToggle" aria-label="Toggle sound">
+      <svg
+        class="sound-on"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+      >
+        <path
+          d="M11 5L6 9H2V15H6L11 19V5Z"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+
+        <path
+          d="M15.54 8.46C16.4774 9.39764 17.0039 10.6692 17.0039 11.995C17.0039 13.3208 16.4774 14.5924 15.54 15.53M19.07 4.93C20.9447 6.80528 21.9979 9.34836 21.9979 12C21.9979 14.6516 20.9447 17.1947 19.07 19.07"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+
+      <svg
+        class="sound-off"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        style="display: none"
+      >
+        <path
+          d="M11 5L6 9H2V15H6L11 19V5Z"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+
+        <path
+          d="M23 9L17 15M17 9L23 15"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+
+    <!-- Audio -->
+    <audio id="bgMusic" loop>
+      <source
+        src="https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+
+    <!-- Main Container -->
+    <div class="container" id="container">
+      <!-- Section 1 -->
+      <!-- Section 1 -->
+      <section class="story-section active" data-section="1">
+        <div class="image-wrapper">
+          <div class="image-overlay"></div>
+
+          <img
+            src="https://i.ibb.co/99drN2Bz/Save-Gram-App-575196029-17945857890080327-1906735067636423338-n.jpg"
+            alt="Beginning"
+            class="section-image"
+          />
+        </div>
+
+        <div class="content-wrapper">
+          <div class="content">
+            <h1 class="title fade-in">Hi You 👋</h1>
+
+            <p class="message fade-in delay-1">
+              I still remember the first time we talked. There was something
+              about your vibe that stayed in my mind longer than I expected.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-number">01</div>
+      </section>
+
+      <!-- Section 2 -->
+      <section class="story-section" data-section="2">
+        <div class="image-wrapper">
+          <div class="image-overlay"></div>
+
+          <img
+            src="https://i.ibb.co/W4BD5jVt/Save-Gram-App-589198468-17945857872080327-8419444565496042792-n.jpg"
+            alt="Favorite"
+            class="section-image"
+          />
+        </div>
+
+        <div class="content-wrapper">
+          <div class="content">
+            <h1 class="title">You became my favorite person somehow 🌸</h1>
+
+            <p class="message">
+              Talking to you feels easy, natural, and honestly one of the best
+              parts of my day.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-number">02</div>
+      </section>
+
+      <!-- Section 3 -->
+      <section class="story-section" data-section="3">
+        <div class="image-wrapper">
+          <div class="image-overlay"></div>
+
+          <img
+            src="https://i.ibb.co/Ndv2rKp9/Save-Gram-App-588922757-17945857863080327-7697343713245952529-n.jpg"
+            alt="Magic"
+            class="section-image"
+          />
+        </div>
+
+        <div class="content-wrapper">
+          <div class="content">
+            <h1 class="title">Your energy is different ✨</h1>
+
+            <p class="message">
+              You have this way of making ordinary conversations feel memorable
+              without even trying.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-number">03</div>
+      </section>
+
+      <!-- Section 4 -->
+      <section class="story-section" data-section="4">
+        <div class="image-wrapper">
+          <div class="image-overlay"></div>
+
+          <img
+            src="https://i.ibb.co/RGNh6Xmx/Save-Gram-App-589031315-17945857854080327-700596765208160482-n.jpg"
+            alt="Beautiful"
+            class="section-image"
+          />
+        </div>
+
+        <div class="content-wrapper">
+          <div class="content">
+            <h1 class="title">You genuinely look beautiful 🤍</h1>
+
+            <p class="message">
+              Not just in pictures, but in the little expressions, smiles, and
+              moments that make you you.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-number">04</div>
+      </section>
+
+      <!-- Section 5 -->
+      <section class="story-section" data-section="5">
+        <div class="image-wrapper">
+          <div class="image-overlay"></div>
+
+          <img
+            src="https://i.ibb.co/Wr5dqvj/Save-Gram-App-575116469-17945857845080327-8928247002727487688-n.jpg"
+            alt="Queen"
+            class="section-image"
+          />
+        </div>
+
+        <div class="content-wrapper">
+          <div class="content">
+            <h1 class="title">You stand out effortlessly 👑</h1>
+
+            <p class="message">
+              There’s a calm confidence in you that makes people notice you
+              without you needing attention.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-number">05</div>
+      </section>
+
+      <!-- Section 6 -->
+      <section class="story-section" data-section="6">
+        <div class="image-wrapper">
+          <div class="image-overlay"></div>
+
+          <img
+            src="https://i.ibb.co/zhr3m9Gw/Save-Gram-App-653395457-17956995207080327-7039564854307622395-n.jpg"
+            alt="Smile"
+            class="section-image"
+          />
+        </div>
+
+        <div class="content-wrapper">
+          <div class="content">
+            <h1 class="title">Your smile is actually addictive 💕</h1>
+
+            <p class="message">
+              It’s the kind of smile that randomly comes to mind even hours
+              later.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-number">06</div>
+      </section>
+
+      <!-- Section 7 -->
+      <section class="story-section" data-section="7">
+        <div class="image-wrapper">
+          <div class="image-overlay"></div>
+
+          <img
+            src="https://i.ibb.co/whHPVX9P/Save-Gram-App-652973645-17956995198080327-9115948428749658940-n.jpg"
+            alt="Complete"
+            class="section-image"
+          />
+        </div>
+
+        <div class="content-wrapper">
+          <div class="content">
+            <h1 class="title">I like talking to you a little too much 😭</h1>
+
+            <p class="message">
+              Somehow our conversations never feel boring, no matter how random
+              they get.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-number">07</div>
+      </section>
+
+      <!-- Section 8 -->
+      <section class="story-section" data-section="8">
+        <div class="image-wrapper">
+          <div class="image-overlay"></div>
+
+          <img
+            src="https://i.ibb.co/RGkgDqpm/Save-Gram-App-651393507-17956995186080327-7605415270030107056-n.jpg"
+            alt="Blessing"
+            class="section-image"
+          />
+        </div>
+
+        <div class="content-wrapper">
+          <div class="content">
+            <h1 class="title">You make days feel lighter 🌙</h1>
+
+            <p class="message">
+              Even a small interaction with you somehow improves my mood
+              instantly.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-number">08</div>
+      </section>
+
+      <!-- Section 9 -->
+      <section class="story-section" data-section="9">
+        <div class="image-wrapper">
+          <div class="image-overlay"></div>
+
+          <img
+            src="https://i.ibb.co/RT2H9jkX/Save-Gram-App-657895745-17962301499080327-5864494085046020323-n.jpg"
+            alt="Pride"
+            class="section-image"
+          />
+        </div>
+
+        <div class="content-wrapper">
+          <div class="content">
+            <h1 class="title">You have a really comforting presence 🥺</h1>
+
+            <p class="message">
+              There’s something peaceful about talking to you that I honestly
+              can’t explain.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-number">09</div>
+      </section>
+
+      <!-- Section 10 -->
+      <section class="story-section" data-section="10">
+        <div class="image-wrapper">
+          <div class="image-overlay"></div>
+
+          <img
+            src="https://i.ibb.co/3mjDq5jV/Save-Gram-App-671876837-17962301544080327-5416881193031451542-n.jpg"
+            alt="Safe"
+            class="section-image"
+          />
+        </div>
+
+        <div class="content-wrapper">
+          <div class="content">
+            <h1 class="title">Being around you feels nice 💗</h1>
+
+            <p class="message">
+              You make things feel less complicated and more genuine.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-number">10</div>
+      </section>
+
+      <!-- Section 11 -->
+      <section class="story-section" data-section="11">
+        <div class="image-wrapper">
+          <div class="image-overlay"></div>
+
+          <img
+            src="https://i.ibb.co/VYTf6rTH/Save-Gram-App-673076671-17962301526080327-9048348713411002433-n.jpg"
+            alt="Forever"
+            class="section-image"
+          />
+        </div>
+
+        <div class="content-wrapper">
+          <div class="content">
+            <h1 class="title">You became important to me 🫶</h1>
+
+            <p class="message">
+              I didn’t really plan it, but somewhere along the way you started
+              meaning a lot to me.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-number">11</div>
+      </section>
+
+      <!-- Section 12 -->
+      <section class="story-section" data-section="12">
+        <div class="image-wrapper">
+          <div class="image-overlay"></div>
+
+          <img
+            src="https://i.ibb.co/wh1y8GkM/Save-Gram-App-673798175-17962301508080327-1340214269310239298-n.jpg"
+            alt="Ending"
+            class="section-image"
+          />
+        </div>
+
+        <div class="content-wrapper">
+          <div class="content">
+            <h1 class="title">I just really like you 🌸</h1>
+
+            <p class="message">
+              Maybe that’s the simplest and most honest way to put it.
+            </p>
+
+            <div class="final-note">
+              <p>— From someone who genuinely admires you</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-number">12</div>
+      </section>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor cursor-follower"></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
